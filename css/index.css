@@ -999,6 +999,11 @@
   color: #89665bb3;
 }
 
+#foot_layout .inner .foot-top .foot-menu li a:hover {
+  text-decoration: underline;
+  color: #502314b3;
+}
+
 /* 개인정보처리방침 밑줄 강조 */
 #foot_layout .inner .foot-top .foot-menu li:nth-child(2) a {
   font-weight: 700;
